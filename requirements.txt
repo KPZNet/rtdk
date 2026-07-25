@@ -1,0 +1,6 @@
+PyQt6>=6.6.0
+PyQt6-WebEngine>=6.6.0
+requests>=2.31.0
+gtfs-realtime-bindings>=0.0.5
+pandas>=2.0.0
+folium>=0.14.0
